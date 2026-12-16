@@ -1,0 +1,4 @@
+id	title	description	link	image_link	availability	price	condition	brand	identifier_exists
+GMC-TEST-001	Cotton T-Shirt Blue	Plain blue t-shirt made of 100% cotton.	https://bar-dy.github.io/products/gmc-test-001.html	https://bar-dy.github.io/images/gmc-test-001.png	in_stock	59.90 ILS	new	GMC Test Store	no
+GMC-TEST-002	Cotton T-Shirt Red	Plain red t-shirt made of 100% cotton.	https://bar-dy.github.io/products/gmc-test-002.html	https://bar-dy.github.io/images/gmc-test-002.png	in_stock	59.90 ILS	new	GMC Test Store	no
+GMC-TEST-003	Canvas Tote Bag	Reusable canvas tote bag with two handles.	https://bar-dy.github.io/products/gmc-test-003.html	https://bar-dy.github.io/images/gmc-test-003.png	out_of_stock	39.00 ILS	new	GMC Test Store	no
