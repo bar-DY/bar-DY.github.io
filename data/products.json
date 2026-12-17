@@ -1,0 +1,1982 @@
+[
+ {
+  "gtin": "3046920029759",
+  "name": "Extra fine dark chocolate",
+  "brand": "Lindt",
+  "quantity": "100g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3046920029759",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3046920028721",
+  "name": "Dark absolute 99% cacao",
+  "brand": "Lindt Sprungli Sas",
+  "quantity": "50 g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3046920028721",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "7622210578464",
+  "name": "Organic 70% Dark Chocolate Bar",
+  "brand": "Green & Black's",
+  "quantity": "90g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/7622210578464",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "4056489366461",
+  "name": "Extra Dark 85% Cocoa",
+  "brand": "Lidl",
+  "quantity": "100 g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/4056489366461",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "4014400901191",
+  "name": "Merci Finest Selection",
+  "brand": "Storck",
+  "quantity": "250g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/4014400901191",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3046920029674",
+  "name": "Lindt Excellence A Touch of Sea Salt Dark",
+  "brand": "Lindt Sprungli Sas",
+  "quantity": "100 g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3046920029674",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3564700257647",
+  "name": "Chocolat 85%",
+  "brand": "Equador",
+  "quantity": "100 g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3564700257647",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5059697731860",
+  "name": "Dark Chocolate",
+  "brand": "Tesco Finest",
+  "quantity": "100g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5059697731860",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "80310891",
+  "name": "Kinder Joy",
+  "brand": "Kinder",
+  "quantity": "20 g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/80310891",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "6111017047873",
+  "name": "Napolitain noir tablette Choco (72%)",
+  "brand": "Aiguebelle",
+  "quantity": "35g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/6111017047873",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3045140105106",
+  "name": "Chocolat au lait du Pays Alpin",
+  "brand": "Milka",
+  "quantity": "200 g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3045140105106",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5059697684616",
+  "name": "Dark Chocolate",
+  "brand": "Tesco Finest",
+  "quantity": "100g",
+  "category": "chocolate",
+  "category_label": "Chocolate",
+  "google_product_category": 4748,
+  "price_range": [
+   9,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5059697684616",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8410376009392",
+  "name": "Gullon Fibre Zero Sugar Free",
+  "brand": "Galletas Gullon S.A.",
+  "quantity": "170 g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8410376009392",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "6111031005033",
+  "name": "Tagger",
+  "brand": "Bimo",
+  "quantity": "22g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/6111031005033",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "6111249960964",
+  "name": "Capri choco",
+  "brand": "Excelo",
+  "quantity": "45g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/6111249960964",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8901719134852",
+  "name": "Parle-G",
+  "brand": "Parle",
+  "quantity": "90g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8901719134852",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8901063139329",
+  "name": "Bourbon",
+  "brand": "Britannia",
+  "quantity": "50g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8901063139329",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "6111031005576",
+  "name": "Original Oreo",
+  "brand": "Oreo",
+  "quantity": "55g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/6111031005576",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8000500310397",
+  "name": "Nutella biscuits",
+  "brand": "Nutella",
+  "quantity": "166 g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8000500310397",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8901063093522",
+  "name": "Good Day - Cashew Cookies",
+  "brand": "Britannia",
+  "quantity": "52.5 g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8901063093522",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8901063162914",
+  "name": "Marie Gold Biscuit",
+  "brand": "Britannia",
+  "quantity": "64 g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8901063162914",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "6111259346710",
+  "name": "Supreme Original",
+  "brand": "Supreme",
+  "quantity": "36g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/6111259346710",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5000168036755",
+  "name": "Digestives The ORIGINAL",
+  "brand": "McVitie's",
+  "quantity": "360g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5000168036755",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5000396021202",
+  "name": "Ritz Crackers Original",
+  "brand": "Pladis (UK) Limited",
+  "quantity": "200g",
+  "category": "cookies",
+  "category_label": "Cookies & Biscuits",
+  "google_product_category": 2229,
+  "price_range": [
+   8,
+   25
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5000396021202",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5053990107384",
+  "name": "Sour Cream & Onion",
+  "brand": "Pringles",
+  "quantity": "40g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5053990107384",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5053990161966",
+  "name": "Texas BBQ Sauce",
+  "brand": "Pringles",
+  "quantity": "165g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5053990161966",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3497917000136",
+  "name": "Chips Paysanne",
+  "brand": "Brets",
+  "quantity": "250 g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3497917000136",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8906010500245",
+  "name": "Balaji Wafers Masala Sev Murmura",
+  "brand": "Balaji Wafers",
+  "quantity": "40 g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8906010500245",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8906010502232",
+  "name": "Balaji wafers panjabi tadka",
+  "brand": "Balaji",
+  "quantity": "22g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8906010502232",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5060042641413",
+  "name": "Sweet Chilli & Red Pepper",
+  "brand": "Tyrrell's",
+  "quantity": "150g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5060042641413",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8411859551445",
+  "name": "Buscalios",
+  "brand": "Risi",
+  "quantity": "35g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8411859551445",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8906010500627",
+  "name": "Chataka Pataka Tangy Tomato",
+  "brand": "Balaji",
+  "quantity": "",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8906010500627",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3560070419456",
+  "name": "Tortilla chips classic",
+  "brand": "Carrefour France",
+  "quantity": "125 g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3560070419456",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8901491100519",
+  "name": "Kurkure",
+  "brand": "Kurkure",
+  "quantity": "78 g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8901491100519",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3168930000020",
+  "name": "Laus nature",
+  "brand": "Lay's",
+  "quantity": "45 g",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3168930000020",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5017764128104",
+  "name": "Chips",
+  "brand": "Kettle",
+  "quantity": "",
+  "category": "snacks",
+  "category_label": "Crisps & Snacks",
+  "google_product_category": 2392,
+  "price_range": [
+   7,
+   19
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5017764128104",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3159470000120",
+  "name": "Corn Flakes",
+  "brand": "Kellogg S Produits Aliment Sas",
+  "quantity": "500 g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3159470000120",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3168930010906",
+  "name": "Cruesli Chocolat noir",
+  "brand": "Pepsico France",
+  "quantity": "450 g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3168930010906",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3168930003632",
+  "name": "Quaker Oats",
+  "brand": "Quaker",
+  "quantity": "800 g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3168930003632",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3560070614202",
+  "name": "Copos de Avena Integral",
+  "brand": "Carrefour France",
+  "quantity": "500 g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3560070614202",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5900617002983",
+  "name": "Granola chocolate / pieces of chocolate",
+  "brand": "Nutrition sante",
+  "quantity": "350 g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5900617002983",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5010029000016",
+  "name": "Weetabix",
+  "brand": "Weetabix",
+  "quantity": "430 g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5010029000016",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5010029000801",
+  "name": "Weetabix",
+  "brand": "Weetabix Limited",
+  "quantity": "900g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5010029000801",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5059319030517",
+  "name": "Corn Flakes",
+  "brand": "Kellogg's",
+  "quantity": "450g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5059319030517",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5070000126579",
+  "name": "Granola Super Nutty",
+  "brand": "Bio&Me",
+  "quantity": "360g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5070000126579",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5018357012497",
+  "name": "Simply Nutty Muesli",
+  "brand": "Dorset Cereals",
+  "quantity": "560 g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5018357012497",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5010029226188",
+  "name": "Muesli Recipe",
+  "brand": "Alpen",
+  "quantity": "550g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5010029226188",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "4056489195917",
+  "name": "Oat Flakes Fine",
+  "brand": "Crownfield",
+  "quantity": "500 g",
+  "category": "cereal",
+  "category_label": "Breakfast Cereal",
+  "google_product_category": 4689,
+  "price_range": [
+   15,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/4056489195917",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8052575090230",
+  "name": "Nocciolata",
+  "brand": "Rigoni di Asiago",
+  "quantity": "250 g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8052575090230",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3451790988677",
+  "name": "Le Beurre Tendre",
+  "brand": "Elle & Vire",
+  "quantity": "250 g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3451790988677",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3272770094412",
+  "name": "L'original tartare ail & fines herbes",
+  "brand": "Fromarsac",
+  "quantity": "250 g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3272770094412",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "7622300685782",
+  "name": "Philadelphia nature 300g",
+  "brand": "Philadelphia",
+  "quantity": "300 g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/7622300685782",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5410093179616",
+  "name": "Vegetal",
+  "brand": "Gonga",
+  "quantity": "500g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5410093179616",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5740900404465",
+  "name": "Spreadable",
+  "brand": "Lurpak",
+  "quantity": "400g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5740900404465",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5410126116953",
+  "name": "Biscoff Smooth",
+  "brand": "Lotus",
+  "quantity": "400g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5410126116953",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8480000512239",
+  "name": "Queso blanco pasteurizado",
+  "brand": "Mercadona",
+  "quantity": "300g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8480000512239",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "7622201693916",
+  "name": "Philadelphia Full fat soft cheese",
+  "brand": "Philadelphia",
+  "quantity": "165g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/7622201693916",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "6111250477567",
+  "name": "Peripella",
+  "brand": "Produit au maroc",
+  "quantity": "",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/6111250477567",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "4056489758716",
+  "name": "Houmous",
+  "brand": "Lidl",
+  "quantity": "200 g",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/4056489758716",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "0068100084245",
+  "name": "Smooth Peanut Butter",
+  "brand": "Kraft",
+  "quantity": "1kg",
+  "category": "spreads",
+  "category_label": "Spreads",
+  "google_product_category": 5740,
+  "price_range": [
+   14,
+   39
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/0068100084245",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "6111101001361",
+  "name": "Asta",
+  "brand": "Asta",
+  "quantity": "45g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/6111101001361",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8901030535895",
+  "name": "Bru Instant Coffee",
+  "brand": "Bru",
+  "quantity": "1.2 g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8901030535895",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "6111101001446",
+  "name": "Asta Black Gold",
+  "brand": "Asta",
+  "quantity": "45 g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/6111101001446",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "4056489440628",
+  "name": "Freeze Dried Instant Coffee",
+  "brand": "Bellarom",
+  "quantity": "200g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/4056489440628",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8887290101004",
+  "name": "The Original Coffee Mix",
+  "brand": "MacCoffee",
+  "quantity": "20g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8887290101004",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8711000673317",
+  "name": "Soluble Instant Coffee",
+  "brand": "L'Or",
+  "quantity": "100g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8711000673317",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "4056489798415",
+  "name": "Instant Coffee Classic",
+  "brand": "Bellarom",
+  "quantity": "200g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/4056489798415",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "4056489234197",
+  "name": "Instant coffee gold decaf",
+  "brand": "Bellarom",
+  "quantity": "100g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/4056489234197",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5039303005004",
+  "name": "costa Smooth Medium Roast",
+  "brand": "Costa Coffee",
+  "quantity": "",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5039303005004",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8711000279472",
+  "name": "Douwe Egberts Pure Gold Coffee 190G",
+  "brand": "Douwe Egberts",
+  "quantity": "",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8711000279472",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "4088600262529",
+  "name": "Decaff Gold Roast Coffee",
+  "brand": "Alcafe",
+  "quantity": "100 g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/4088600262529",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5018374230775",
+  "name": "Tesco Gold Coffee 200G",
+  "brand": "Tesco",
+  "quantity": "200 g",
+  "category": "coffee",
+  "category_label": "Coffee",
+  "google_product_category": 1868,
+  "price_range": [
+   25,
+   69
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5018374230775",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5060482840209",
+  "name": "Apple & Raisin Oat Bar",
+  "brand": "Deliciously Ella",
+  "quantity": "50g",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5060482840209",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5000118047817",
+  "name": "Peach Ice Tea",
+  "brand": "Lipton",
+  "quantity": "500ml",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5000118047817",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5449000236623",
+  "name": "fuze Tea Peach Hibiscus",
+  "brand": "FuzeTea",
+  "quantity": "500 ml",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5449000236623",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "9350271000164",
+  "name": "Kombucha",
+  "brand": "Remedy",
+  "quantity": "700 ml",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/9350271000164",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "6111252422978",
+  "name": "Lipton",
+  "brand": "Lipton",
+  "quantity": "",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/6111252422978",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "0152143640831",
+  "name": "Annasma Tea",
+  "brand": "Ste Janah Freres",
+  "quantity": "500g",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/0152143640831",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5063270101353",
+  "name": "Lipton green tea classic",
+  "brand": "Lipton",
+  "quantity": "",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5063270101353",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5060346831008",
+  "name": "Peach Iced Tea",
+  "brand": "Harry Brompton's",
+  "quantity": "",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5060346831008",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5010357112061",
+  "name": "Yorkshire Tea 80 Tea Bags",
+  "brand": "Taylors of Harrogate",
+  "quantity": "250g",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5010357112061",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "8803217017562",
+  "name": "Citron Ginger Tea",
+  "brand": "Vonbee",
+  "quantity": "2kg",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/8803217017562",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5060512670943",
+  "name": "Apple & Elderflower Organic Kombucha",
+  "brand": "Hip Pop",
+  "quantity": "",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5060512670943",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5060941970379",
+  "name": "Vanilla Matcha",
+  "brand": "Perfect Ted",
+  "quantity": "75 g",
+  "category": "tea",
+  "category_label": "Tea",
+  "google_product_category": 2073,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5060941970379",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5449000054227",
+  "name": "Coca-Cola Original Taste",
+  "brand": "Coca-Cola",
+  "quantity": "1 L",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5449000054227",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5449000131805",
+  "name": "Coca-Cola Zero Sugar",
+  "brand": "Coca-Cola",
+  "quantity": "330 ml",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5449000131805",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "54491472",
+  "name": "Cola",
+  "brand": "Coca-Cola",
+  "quantity": "500 ml",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/54491472",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "42105220",
+  "name": "Coca Cola",
+  "brand": "Coca-Cola",
+  "quantity": "450 ml",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/42105220",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5449000334343",
+  "name": "Schweppes citron 1l",
+  "brand": "Schweppes",
+  "quantity": "",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5449000334343",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5449000008046",
+  "name": "Coca-Cola slim 25cl",
+  "brand": "Coca-Cola",
+  "quantity": "250 ml",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5449000008046",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "90162602",
+  "name": "Red Bull Energy Drink",
+  "brand": "Red Bull",
+  "quantity": "250 ml",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/90162602",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "54022263",
+  "name": "Cola",
+  "brand": "Schweppes",
+  "quantity": "",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/54022263",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3502110009357",
+  "name": "Pepsi Max",
+  "brand": "Pepsi",
+  "quantity": "1,5 L",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3502110009357",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5449000036919",
+  "name": "Hawai Ananas",
+  "brand": "Coca-Cola",
+  "quantity": "1l",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5449000036919",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "5449000133335",
+  "name": "Coca-Cola Zero Sugar",
+  "brand": "Coca-Cola",
+  "quantity": "250g",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/5449000133335",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3124480186850",
+  "name": "Indian Tonic",
+  "brand": "Schweppes",
+  "quantity": "33 cl",
+  "category": "drinks",
+  "category_label": "Soft Drinks",
+  "google_product_category": 2628,
+  "price_range": [
+   5,
+   15
+  ],
+  "source_url": "https://world.openfoodfacts.org/product/3124480186850",
+  "source": "Open Food Facts"
+ },
+ {
+  "gtin": "3286010022042",
+  "name": "Shampooing Extra Doux",
+  "brand": "Naturel Moi",
+  "quantity": "250 ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/3286010022042",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "4056489254744",
+  "name": "Cien Shampoo",
+  "brand": "Cien",
+  "quantity": "300ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/4056489254744",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8001841054988",
+  "name": "Charcoal Detox",
+  "brand": "Head & Shoulders",
+  "quantity": "",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8001841054988",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "6281031267158",
+  "name": "Syoss Pure Smooth Micellar Shampoo",
+  "brand": "Schwarzkopf & Henkel",
+  "quantity": "500 ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/6281031267158",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8700216156004",
+  "name": "Classic",
+  "brand": "Head Shoulders",
+  "quantity": "330 ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8700216156004",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8700216208222",
+  "name": "Pro expert",
+  "brand": "Head & Shoulders",
+  "quantity": "250 ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8700216208222",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "6111273490154",
+  "name": "Ikko Cosmetics Shampoo for Men",
+  "brand": "Ikko Cosmetics",
+  "quantity": "200ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/6111273490154",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "3600542461511",
+  "name": "Honey Treasures Shampoo",
+  "brand": "Garnier",
+  "quantity": "250 ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/3600542461511",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "3600522401032",
+  "name": "Elvital Shampoo Color Vive",
+  "brand": "L'Oreal Norge As",
+  "quantity": "500ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/3600522401032",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "6281006534704",
+  "name": "Tresemme Low Sulphate 200Ml",
+  "brand": "Shampoo",
+  "quantity": "200ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/6281006534704",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "0022796974211",
+  "name": "Kukui Oil Shampoo",
+  "brand": "Ogx",
+  "quantity": "",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/0022796974211",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "0817513019920",
+  "name": "Cantu Grapeseed Strengthening Shampoo With Shea Butter 400ml",
+  "brand": "Cantu",
+  "quantity": "400ml",
+  "category": "shampoo",
+  "category_label": "Shampoo",
+  "google_product_category": 543615,
+  "price_range": [
+   15,
+   45
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/0817513019920",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8904109450327",
+  "name": "Dant Kanti Natural Toothpaste",
+  "brand": "Patanjali",
+  "quantity": "200g",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8904109450327",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8718951564862",
+  "name": "Colgate Triple Action Toothpaste",
+  "brand": "Colgate",
+  "quantity": "75 ml",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8718951564862",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8718951658585",
+  "name": "Colgate Max White One",
+  "brand": "Colgate",
+  "quantity": "75ml",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8718951658585",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "4088600192079",
+  "name": "Flouride Toothpaste",
+  "brand": "Dentitex",
+  "quantity": "",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/4088600192079",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "5013965951732",
+  "name": "Whitening Crystals",
+  "brand": "Oral B",
+  "quantity": "",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/5013965951732",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "6221048407932",
+  "name": "Cavity Fighter",
+  "brand": "Signal",
+  "quantity": "120 ml",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/6221048407932",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8710908842528",
+  "name": "Sensitive",
+  "brand": "Zendium",
+  "quantity": "75 ml",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8710908842528",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "4070765006520",
+  "name": "Antibakterielle Zahnpasta",
+  "brand": "Dontodent",
+  "quantity": "125ml",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/4070765006520",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "6920354822193",
+  "name": "Colgate",
+  "brand": "Colgate",
+  "quantity": "",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/6920354822193",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "93568609",
+  "name": "Anticavity Toothpaste, Watermelon Flavor",
+  "brand": "HiSmile",
+  "quantity": "2.1oz",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/93568609",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8901207027420",
+  "name": "Toothpaste",
+  "brand": "Dabur",
+  "quantity": "300g",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8901207027420",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8718951683440",
+  "name": "Total Active Protection",
+  "brand": "Colgate",
+  "quantity": "125ml",
+  "category": "toothpaste",
+  "category_label": "Toothpaste",
+  "google_product_category": 1360,
+  "price_range": [
+   9,
+   29
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8718951683440",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "3600551146041",
+  "name": "Magnesium Protect 48H Invisible 0% Alcohol",
+  "brand": "Narta Homme",
+  "quantity": "",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/3600551146041",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8718951087415",
+  "name": "Men Natur Protect Deodorant",
+  "brand": "Sanex",
+  "quantity": "50 ml",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8718951087415",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "0033200197935",
+  "name": "Essentials Rosemary Lavender",
+  "brand": "Arm & Hammer",
+  "quantity": "",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/0033200197935",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "4005900388674",
+  "name": "Men Black & White Invisible Original",
+  "brand": "Nivea",
+  "quantity": "50 ml",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/4005900388674",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "4005808837359",
+  "name": "Pearl & Beauty Roll-On Anti-Perspirant",
+  "brand": "Nivea",
+  "quantity": "50 mL",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/4005808837359",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "4005900485243",
+  "name": "Men Dry Fresh",
+  "brand": "Nivea",
+  "quantity": "50 ml",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/4005900485243",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "59099604",
+  "name": "Advanced Care Original Antiperspirant",
+  "brand": "Dove",
+  "quantity": "50ml",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/59099604",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "4066447770704",
+  "name": "Sensitive Deodorant",
+  "brand": "Balea",
+  "quantity": "200ml",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/4066447770704",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "8720181028755",
+  "name": "Excite Deodorant Body Spray",
+  "brand": "Axe",
+  "quantity": "150ml",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/8720181028755",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "0012044038925",
+  "name": "Pure Sport",
+  "brand": "Old Spice",
+  "quantity": "85 g",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/0012044038925",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "0022200941525",
+  "name": "Regular",
+  "brand": "Speed Stick",
+  "quantity": "3 Oz",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/0022200941525",
+  "source": "Open Beauty Facts"
+ },
+ {
+  "gtin": "4066447948134",
+  "name": "Sensitive Deodorant 0% Aluminium",
+  "brand": "Balea",
+  "quantity": "200 ml",
+  "category": "deodorant",
+  "category_label": "Deodorant",
+  "google_product_category": 484,
+  "price_range": [
+   12,
+   35
+  ],
+  "source_url": "https://world.openbeautyfacts.org/product/4066447948134",
+  "source": "Open Beauty Facts"
+ }
+]
