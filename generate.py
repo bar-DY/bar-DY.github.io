@@ -54,6 +54,11 @@ EXCLUDE = {
     "3560070614202", "3272770094412", "3451790988677", "3497917000136", "5449000334343", "7622300685782",
 }
 
+HANDLING_DAYS = (0, 1)
+TRANSIT_DAYS = (2, 5)
+FEED_HEADERS = {
+    "shipping": "shipping(country:service:price:min_handling_time:max_handling_time:min_transit_time:max_transit_time)",
+}
 FEED_COLUMNS = [
     "id", "title", "description", "link", "image_link", "availability", "availability_date", "price", "sale_price",
     "condition", "brand", "gtin", "google_product_category", "product_type", "shipping",
@@ -330,7 +335,7 @@ def main():
 </div>"""
     (ROOT / "checkout.html").write_text(render(f"Checkout | {STORE}", checkout, categories))
 
-    rows = ["\t".join(FEED_COLUMNS)]
+    rows = ["\t".join(FEED_HEADERS.get(c, c) for c in FEED_COLUMNS)]
     for item in items:
         values = {
             "id": item["id"], "title": item["title"], "description": item["description"], "link": item["url"],
@@ -338,8 +343,8 @@ def main():
             "price": f"{item['price']:.2f} {CURRENCY}", "sale_price": f"{item['sale']:.2f} {CURRENCY}" if item["sale"] else "",
             "condition": "new", "brand": item["brand"], "gtin": item["gtin"], "google_product_category": item["gpc"],
             "product_type": item["category_label"],
-            # country:region:service:price. Every product costs less than the free-shipping threshold.
-            "shipping": f"{COUNTRY}::Standard:{SHIPPING_COST:.2f} {CURRENCY}",
+            # Every product costs less than the free-shipping threshold, so each one ships at the standard rate.
+            "shipping": f"{COUNTRY}:Standard:{SHIPPING_COST:.2f} {CURRENCY}:{HANDLING_DAYS[0]}:{HANDLING_DAYS[1]}:{TRANSIT_DAYS[0]}:{TRANSIT_DAYS[1]}",
         }
         rows.append("\t".join(str(values[c]).replace("\t", " ") for c in FEED_COLUMNS))
     (ROOT / "feed.tsv").write_text("\n".join(rows) + "\n")
