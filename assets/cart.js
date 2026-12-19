@@ -19,7 +19,7 @@ function updateCartCount() {
 }
 
 function formatPrice(value) {
-  return `₪${value.toFixed(2)}`;
+  return `$${value.toFixed(2)}`;
 }
 
 function addToCart(button) {
@@ -72,7 +72,7 @@ function renderCart() {
     });
     body.appendChild(row);
   });
-  const shipping = total >= 199 ? 0 : 29;
+  const shipping = total >= 50 ? 0 : 5.99;
   document.getElementById("cart-subtotal").textContent = formatPrice(total);
   document.getElementById("cart-shipping").textContent = shipping === 0 ? "Free" : formatPrice(shipping);
   document.getElementById("cart-total").textContent = formatPrice(total + shipping);

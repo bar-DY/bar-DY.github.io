@@ -20,7 +20,7 @@ USER_AGENT = "HarborLaneDemoStore/1.0 (catalog integration test)"
 PER_CATEGORY = 12
 MIN_IMAGE_SIDE = 600
 
-# (store category slug, store category label, OFF/OBF host, OFF category tag, Google category ID, price range in ILS)
+# (store category slug, store category label, OFF/OBF host, OFF category tag, Google category ID, price range in ILS, converted to USD by generate.py)
 SOURCES = [
     ("chocolate", "Chocolate", "world.openfoodfacts.org", "chocolates", 4748, (9, 35)),
     ("cookies", "Cookies & Biscuits", "world.openfoodfacts.org", "biscuits", 2229, (8, 25)),

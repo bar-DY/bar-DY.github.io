@@ -5,7 +5,7 @@ A demo online store for testing a Google Merchant Center catalog integration. It
 - Store: https://bar-dy.github.io/
 - Product feed (tab-separated): https://bar-dy.github.io/feed.tsv
 
-Products are real (brands, EAN barcodes, photos) and come from [Open Food Facts](https://world.openfoodfacts.org) and [Open Beauty Facts](https://world.openbeautyfacts.org), under the ODbL and CC BY-SA 3.0 licences. Prices and stock levels are made up.
+Products are real (brands, EAN barcodes, photos) and come from [Open Food Facts](https://world.openfoodfacts.org) and [Open Beauty Facts](https://world.openbeautyfacts.org), under the ODbL and CC BY-SA 3.0 licences. Prices (USD, for the US market) and stock levels are made up.
 
 ## Rebuild
 

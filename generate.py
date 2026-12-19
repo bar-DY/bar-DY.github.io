@@ -12,10 +12,12 @@ from pathlib import Path
 
 BASE_URL = "https://bar-dy.github.io"
 STORE = "Harbor Lane"
-CURRENCY = "ILS"
-SYMBOL = "₪"
-FREE_SHIPPING_FROM = 199
-SHIPPING_COST = 29
+COUNTRY = "US"
+CURRENCY = "USD"
+SYMBOL = "$"
+FREE_SHIPPING_FROM = 50
+SHIPPING_COST = 5.99
+ILS_PER_USD = 3.6  # data/products.json keeps price ranges in shekels
 SEED = 42
 ROOT = Path(__file__).parent
 VERIFICATION = '<meta name="google-site-verification" content="Q5kXT0tfCAhO3V26Q2oP6H8tgqe0-rZKNG3lsnStoQI" />'
@@ -86,18 +88,18 @@ def build_catalog(rng, raw_products):
             title = f"{title}, {raw['quantity']}"
         title = title[:150]
         low, high = raw["price_range"]
-        base = rng.randint(low, high) - 0.1
+        base = round(rng.randint(low, high) / ILS_PER_USD, 1) - 0.01
         status = rng.choices(["in_stock", "out_of_stock", "backorder"], weights=[86, 10, 4])[0]
         item_id = f"HL-{raw['gtin']}"
         items.append({
             "id": item_id, "slug": item_id.lower(), "gtin": raw["gtin"], "brand": brand, "title": title,
             "description": (
-                f"{title}. Genuine {brand} product, sold by {STORE} and shipped from our Tel Aviv warehouse. "
+                f"{title}. Genuine {brand} product, sold by {STORE} and shipped from our US warehouse. "
                 f"See the packaging for ingredients, allergens, and usage instructions."
             ),
             "category": raw["category"], "category_label": raw["category_label"],
             "gpc": raw["google_product_category"], "price": base,
-            "sale": round(base * 0.85, 1) if rng.random() < 0.2 else None,
+            "sale": round(base * 0.85, 2) if rng.random() < 0.2 else None,
             "availability": status,
             "availability_date": backorder.strftime("%Y-%m-%dT00:00Z") if status == "backorder" else "",
             "availability_date_human": backorder.strftime("%-d %B %Y"),
@@ -123,7 +125,7 @@ def render(title, body, categories, depth=0, head_extra="", description=""):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title>
-  <meta name="description" content="{esc(description or f'{STORE}: snacks, drinks, coffee, and personal care, delivered across Israel.')}">
+  <meta name="description" content="{esc(description or f'{STORE}: snacks, drinks, coffee, and personal care, delivered across the US.')}">
   <link rel="stylesheet" href="{up}assets/style.css">
   <script src="{up}assets/cart.js" defer></script>
   {head_extra}
@@ -143,7 +145,7 @@ def render(title, body, categories, depth=0, head_extra="", description=""):
   <footer class="site">
     <div class="container">
       <div class="cols">
-        <div><h4>{STORE}</h4><p>Snacks, drinks, coffee, and personal care from brands you know, delivered across Israel.</p></div>
+        <div><h4>{STORE}</h4><p>Snacks, drinks, coffee, and personal care from brands you know, delivered across the US.</p></div>
         <div><h4>Shop</h4>{nav}</div>
         <div><h4>Help</h4>
           <a href="{up}pages/shipping.html">Shipping</a>
@@ -218,7 +220,7 @@ def product_page(item, categories):
       <ul class="perks">
         <li>Free shipping on orders over {money(FREE_SHIPPING_FROM)}</li>
         <li>Unopened items can be returned within 14 days</li>
-        <li>Prices include VAT</li>
+        <li>Prices exclude sales tax</li>
       </ul>
       <div class="details"><p>{esc(item['description'])}</p><dl>{dl}</dl>
         <p class="credit">Product data and photo: <a href="{item['source_url']}">{item['source']}</a> contributors (ODbL, CC BY-SA 3.0).</p>
@@ -232,16 +234,16 @@ def product_page(item, categories):
 
 STATIC_PAGES = {
     "about": ("About us", f"""
-<p>{STORE} is a small online grocery and personal care shop. We stock popular snacks, drinks, coffee, tea, and toiletries from brands you know, and ship them from our warehouse in Tel Aviv.</p>
+<p>{STORE} is a small online grocery and personal care shop. We stock popular snacks, drinks, coffee, tea, and toiletries from brands you know, and ship them across the United States.</p>
 <p>This site is a demo store built to test product catalog integrations. Orders placed here are not processed or charged.</p>
 <p>{CREDIT}</p>"""),
     "contact": ("Contact us", """
 <p>Our customer service team answers Sunday to Thursday, 9:00 to 17:00.</p>
 <h2>Email</h2><p>support@harborlane.example</p>
-<h2>Phone</h2><p>+972-3-555-0100</p>
-<h2>Address</h2><p>Harbor Lane Ltd., 10 Example Street, Tel Aviv, Israel</p>"""),
+<h2>Phone</h2><p>+1 555-010-0100</p>
+<h2>Address</h2><p>Harbor Lane Inc., 10 Example Street, Springfield, USA</p>"""),
     "shipping": ("Shipping", f"""
-<p>We ship to all addresses in Israel.</p>
+<p>We ship to all addresses in the 50 US states.</p>
 <h2>Costs</h2><p>Standard shipping is {money(SHIPPING_COST)}. Orders over {money(FREE_SHIPPING_FROM)} ship free.</p>
 <h2>Delivery times</h2><p>We dispatch in-stock orders within 1 business day. Delivery takes 2 to 5 business days. Backordered items ship from the date shown on the product page.</p>"""),
     "returns": ("Returns and refunds", """
@@ -250,12 +252,12 @@ STATIC_PAGES = {
 <h2>Refunds</h2><p>We refund the original payment method within 14 days of receiving the return.</p>
 <h2>Damaged items</h2><p>If an item arrives damaged or past its best-before date, email us a photo within 7 days and we'll refund or replace it.</p>"""),
     "faq": ("FAQ", f"""
-<h2>Do prices include VAT?</h2><p>Yes. All prices are in Israeli shekels and include VAT.</p>
+<h2>Do prices include sales tax?</h2><p>No. Prices are in US dollars. Sales tax is added at checkout based on your shipping address.</p>
 <h2>Are the products genuine?</h2><p>Yes. We sell original branded products. Each product page shows the brand and barcode.</p>
 <h2>When is shipping free?</h2><p>On orders over {money(FREE_SHIPPING_FROM)}.</p>"""),
     "terms": ("Terms of service", f"""
 <p>These terms apply to purchases from {STORE}. By placing an order you agree to them.</p>
-<h2>Prices</h2><p>Prices are in Israeli shekels and include VAT. We may correct obvious pricing errors before dispatch.</p>
+<h2>Prices</h2><p>Prices are in US dollars and exclude sales tax. We may correct obvious pricing errors before dispatch.</p>
 <h2>Demo notice</h2><p>This is a demo store for catalog integration testing. No orders are processed or charged.</p>"""),
     "privacy": ("Privacy policy", f"""
 <p>{STORE} collects only the information needed to process orders: name, address, email, and phone number.</p>
@@ -337,7 +339,7 @@ def main():
             "condition": "new", "brand": item["brand"], "gtin": item["gtin"], "google_product_category": item["gpc"],
             "product_type": item["category_label"],
             # country:region:service:price. Every product costs less than the free-shipping threshold.
-            "shipping": f"IL::Standard:{SHIPPING_COST:.2f} {CURRENCY}",
+            "shipping": f"{COUNTRY}::Standard:{SHIPPING_COST:.2f} {CURRENCY}",
         }
         rows.append("\t".join(str(values[c]).replace("\t", " ") for c in FEED_COLUMNS))
     (ROOT / "feed.tsv").write_text("\n".join(rows) + "\n")
