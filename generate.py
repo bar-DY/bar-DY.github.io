@@ -54,7 +54,7 @@ EXCLUDE = {
 
 FEED_COLUMNS = [
     "id", "title", "description", "link", "image_link", "availability", "availability_date", "price", "sale_price",
-    "condition", "brand", "gtin", "google_product_category", "product_type",
+    "condition", "brand", "gtin", "google_product_category", "product_type", "shipping",
 ]
 
 
@@ -336,6 +336,8 @@ def main():
             "price": f"{item['price']:.2f} {CURRENCY}", "sale_price": f"{item['sale']:.2f} {CURRENCY}" if item["sale"] else "",
             "condition": "new", "brand": item["brand"], "gtin": item["gtin"], "google_product_category": item["gpc"],
             "product_type": item["category_label"],
+            # country:region:service:price. Every product costs less than the free-shipping threshold.
+            "shipping": f"IL::Standard:{SHIPPING_COST:.2f} {CURRENCY}",
         }
         rows.append("\t".join(str(values[c]).replace("\t", " ") for c in FEED_COLUMNS))
     (ROOT / "feed.tsv").write_text("\n".join(rows) + "\n")
